@@ -384,20 +384,20 @@ Untuk menjamin bahwa solusi yang dihasilkan selalu memiliki jumlah langkah palin
 Tabel berikut menunjukkan distribusi jumlah gerakan optimal pada kubus 2x2x2 dalam metrik *Half-Turn Metric* (HTM):
 
 | Jarak (Kedalaman BFS) |    Jumlah State    | Keterangan                             |
-| :-------------------: | :-----------------: | :------------------------------------- |
-|           0           |          1          | Posisi Solved                          |
-|           1           |          9          | 1 gerakan dari solved                  |
+| :-------------------: | :----------------: | :------------------------------------- |
+|           0           |         1          | Posisi Solved                          |
+|           1           |         9          | 1 gerakan dari solved                  |
 |           2           |         54         | 2 gerakan                              |
-|           3           |         321         |                                        |
-|           4           |        1.847        |                                        |
-|           5           |        9.997        |                                        |
+|           3           |        321         |                                        |
+|           4           |       1.847        |                                        |
+|           5           |       9.992        |                                        |
 |           6           |       50.136       |                                        |
-|           7           |       217.332       |                                        |
-|           8           |       733.956       |                                        |
-|           9           |      1.378.100      | Kedalaman dengan state terbanyak       |
-|          10          |      1.253.945      |                                        |
-|          11          |       28.462       | **God's Number** (Jarak terjauh) |
-|    **Total**    | **3.674.160** | **100% State Space Terjangkau**  |
+|           7           |      227.536       |                                        |
+|           8           |      870.072       |                                        |
+|           9           |     1.887.748      | Kedalaman dengan state terbanyak       |
+|          10           |      623.800       |                                        |
+|          11           |       2.644        | **God's Number** (Jarak terjauh)       |
+|       **Total**       |   **3.674.160**    | **100% State Space Terjangkau**        |
 
 *Kesimpulan Matematis: Tidak ada satu pun susunan kubus 2x2x2 di dunia ini yang membutuhkan lebih dari 11 gerakan untuk diselesaikan.*
 
