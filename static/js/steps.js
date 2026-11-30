@@ -68,4 +68,19 @@ function showSteps(visible) {
 function initSteps() {
   document.getElementById("step-next").addEventListener("click", () => goToFrame(state.frameIdx + 1));
   document.getElementById("step-prev").addEventListener("click", () => goToFrame(state.frameIdx - 1));
+
+  window.addEventListener("keydown", e => {
+    if (state.mode !== "preview") return;
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    const tag = e.target?.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.target?.isContentEditable) return;
+
+    if (e.key === "ArrowRight") {
+      e.preventDefault();
+      goToFrame(state.frameIdx + 1);
+    } else if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      goToFrame(state.frameIdx - 1);
+    }
+  });
 }
